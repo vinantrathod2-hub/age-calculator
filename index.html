@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Age Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Age Calculator</h1>
+    <p class="subtitle">Enter your birth year to find out your age.</p>
+
+    <div class="input-group">
+      <label for="birthYear">Birth Year</label>
+      <div class="controls">
+        <input
+          type="number"
+          id="birthYear"
+          placeholder="e.g. 2000"
+          min="1900"
+          step="1"
+          inputmode="numeric"
+        >
+        <button id="calculateBtn" type="button">Calculate</button>
+      </div>
+    </div>
+
+    <div id="resultContainer" aria-live="polite"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
